@@ -9,8 +9,8 @@
       "unit": "美元/盎司",
       "color": "#d97706",
       "favorite": true,
-      "price": 3607.3799,
-      "change": -1.01,
+      "price": 3660.8301,
+      "change": 1.67,
       "source": "Gold-API公开现货报价",
       "delayed": true,
       "unavailable": false
@@ -24,8 +24,8 @@
       "unit": "美元/盎司",
       "color": "#b7c4cf",
       "favorite": true,
-      "price": 43.2215,
-      "change": -0.3,
+      "price": 44.5375,
+      "change": 3.48,
       "source": "Gold-API公开现货报价",
       "delayed": true,
       "unavailable": false
@@ -39,8 +39,8 @@
       "unit": "美元/桶",
       "color": "#155eef",
       "favorite": true,
-      "price": 82.24,
-      "change": 1.01,
+      "price": 86.72,
+      "change": 4.77,
       "source": "FRED公开日频商品价格",
       "delayed": true,
       "unavailable": false
@@ -62,223 +62,223 @@
   ],
   "sectors": [
     {
-      "name": "稀土",
-      "group": "other",
-      "change": 10,
+      "name": "横向通用软件",
+      "group": "tech",
+      "change": 5.79,
       "heat": 99,
-      "flow": 11.8,
-      "breadth": "4/4"
+      "flow": 12.2,
+      "breadth": "33/34"
     },
     {
-      "name": "磁性材料",
+      "name": "其他数字媒体",
       "group": "other",
-      "change": 8.78,
-      "heat": 99,
-      "flow": 5.2,
-      "breadth": "13/15"
-    },
-    {
-      "name": "教育运营及其他",
-      "group": "other",
-      "change": 7.77,
-      "heat": 99,
-      "flow": 0,
-      "breadth": "1/1"
-    },
-    {
-      "name": "钨",
-      "group": "other",
-      "change": 6.17,
-      "heat": 99,
-      "flow": 3.8,
-      "breadth": "4/4"
-    },
-    {
-      "name": "钴",
-      "group": "other",
-      "change": 6.08,
-      "heat": 99,
-      "flow": 0.4,
+      "change": 5.14,
+      "heat": 93,
+      "flow": 1.6,
       "breadth": "2/2"
+    },
+    {
+      "name": "通信应用增值服务",
+      "group": "tech",
+      "change": 4.78,
+      "heat": 93,
+      "flow": 5.2,
+      "breadth": "16/17"
+    },
+    {
+      "name": "IT服务Ⅲ",
+      "group": "other",
+      "change": 4.75,
+      "heat": 99,
+      "flow": 34.5,
+      "breadth": "127/137"
+    },
+    {
+      "name": "IT服务Ⅱ",
+      "group": "other",
+      "change": 4.75,
+      "heat": 99,
+      "flow": 34.5,
+      "breadth": "127/137"
     },
     {
       "name": "涂料",
       "group": "other",
-      "change": 5.15,
-      "heat": 91,
-      "flow": 0.1,
-      "breadth": "2/2"
-    },
-    {
-      "name": "纺织鞋类制造",
-      "group": "other",
-      "change": 4.46,
-      "heat": 86,
+      "change": 4.61,
+      "heat": 87,
       "flow": 0,
-      "breadth": "1/1"
+      "breadth": "1/2"
     },
     {
-      "name": "物业管理",
-      "group": "other",
-      "change": 4.2,
-      "heat": 85,
-      "flow": 0.9,
-      "breadth": "10/11"
+      "name": "通信工程及服务",
+      "group": "tech",
+      "change": 4.47,
+      "heat": 86,
+      "flow": 0.4,
+      "breadth": "18/18"
     },
     {
-      "name": "金属新材料",
+      "name": "超市",
       "group": "other",
-      "change": 3.7,
-      "heat": 85,
-      "flow": 5.5,
-      "breadth": "20/36"
-    },
-    {
-      "name": "房地产服务",
-      "group": "other",
-      "change": 3.49,
-      "heat": 79,
-      "flow": 0.9,
-      "breadth": "13/15"
-    },
-    {
-      "name": "小金属",
-      "group": "other",
-      "change": 3.12,
+      "change": 4.4,
       "heat": 88,
-      "flow": 12.7,
-      "breadth": "19/27"
+      "flow": 2.9,
+      "breadth": "7/7"
     },
     {
-      "name": "大气治理",
+      "name": "其他黑色家电",
       "group": "other",
-      "change": 2.63,
-      "heat": 71,
-      "flow": 0.2,
-      "breadth": "5/7"
+      "change": 4.37,
+      "heat": 85,
+      "flow": 0.1,
+      "breadth": "5/5"
     },
     {
-      "name": "油气开采Ⅲ",
+      "name": "黑色家电",
       "group": "other",
-      "change": 2.03,
-      "heat": 67,
-      "flow": -0.7,
-      "breadth": "3/5"
+      "change": 4.34,
+      "heat": 94,
+      "flow": 9,
+      "breadth": "7/9"
     },
     {
-      "name": "油气开采Ⅱ",
+      "name": "彩电",
       "group": "other",
-      "change": 2.03,
-      "heat": 67,
-      "flow": -0.7,
-      "breadth": "3/5"
+      "change": 4.32,
+      "heat": 93,
+      "flow": 8.8,
+      "breadth": "2/4"
     },
     {
-      "name": "电能综合服务",
+      "name": "集成电路封测",
       "group": "other",
-      "change": 1.96,
-      "heat": 66,
-      "flow": 0.8,
-      "breadth": "8/12"
+      "change": 4.29,
+      "heat": 90,
+      "flow": 5.7,
+      "breadth": "13/13"
     },
     {
-      "name": "煤炭",
-      "group": "cycle",
-      "change": 0.93,
-      "heat": 61,
-      "flow": 3.2,
-      "breadth": "26/32"
+      "name": "餐饮",
+      "group": "other",
+      "change": 4.28,
+      "heat": 85,
+      "flow": 0.7,
+      "breadth": "3/3"
     },
     {
-      "name": "煤炭开采",
-      "group": "cycle",
-      "change": 0.82,
-      "heat": 60,
-      "flow": 3.1,
-      "breadth": "22/27"
+      "name": "通信服务",
+      "group": "tech",
+      "change": 4.18,
+      "heat": 89,
+      "flow": 5.8,
+      "breadth": "34/38"
     },
     {
-      "name": "电力",
-      "group": "cycle",
-      "change": 0.23,
-      "heat": 55,
-      "flow": -2.8,
-      "breadth": "53/107"
+      "name": "航天装备Ⅲ",
+      "group": "defense",
+      "change": 3.83,
+      "heat": 84,
+      "flow": 3.6,
+      "breadth": "9/9"
     },
     {
-      "name": "油气及炼化工程",
-      "group": "cycle",
-      "change": 0.12,
-      "heat": 51,
-      "flow": -0.2,
-      "breadth": "3/6"
+      "name": "航天装备Ⅱ",
+      "group": "defense",
+      "change": 3.83,
+      "heat": 84,
+      "flow": 3.6,
+      "breadth": "9/9"
     },
     {
-      "name": "氟化工概念",
-      "group": "cycle",
-      "change": 0,
-      "heat": 51,
-      "flow": -1.5,
-      "breadth": "18/45"
+      "name": "半导体设备",
+      "group": "tech",
+      "change": 3.8,
+      "heat": 96,
+      "flow": 15.4,
+      "breadth": "25/25"
     },
     {
-      "name": "保险重仓",
-      "group": "finance",
-      "change": -0.04,
-      "heat": 57,
-      "flow": -7.6,
-      "breadth": "33/67"
+      "name": "军工电子Ⅲ",
+      "group": "defense",
+      "change": 3.27,
+      "heat": 85,
+      "flow": 8.8,
+      "breadth": "58/61"
     },
     {
-      "name": "绿色电力",
-      "group": "cycle",
-      "change": -0.28,
-      "heat": 61,
-      "flow": -12.9,
-      "breadth": "79/176"
+      "name": "军工电子Ⅱ",
+      "group": "defense",
+      "change": 3.27,
+      "heat": 85,
+      "flow": 8.8,
+      "breadth": "58/61"
     },
     {
-      "name": "参股银行",
-      "group": "finance",
-      "change": -0.33,
-      "heat": 54,
-      "flow": -6.3,
-      "breadth": "85/219"
+      "name": "商业航天",
+      "group": "defense",
+      "change": 3.05,
+      "heat": 92,
+      "flow": 52,
+      "breadth": "294/331"
     },
     {
-      "name": "煤化工概念",
-      "group": "cycle",
-      "change": -0.36,
-      "heat": 50,
-      "flow": -3.1,
-      "breadth": "34/76"
+      "name": "半导体材料",
+      "group": "tech",
+      "change": 2.96,
+      "heat": 80,
+      "flow": -6.6,
+      "breadth": "31/32"
+    },
+    {
+      "name": "第三代半导体",
+      "group": "tech",
+      "change": 2.96,
+      "heat": 92,
+      "flow": 32.4,
+      "breadth": "114/121"
+    },
+    {
+      "name": "半导体",
+      "group": "tech",
+      "change": 2.95,
+      "heat": 92,
+      "flow": 18.6,
+      "breadth": "179/188"
+    },
+    {
+      "name": "国防军工",
+      "group": "defense",
+      "change": 2.3,
+      "heat": 79,
+      "flow": 11,
+      "breadth": "123/140"
     }
   ],
   "aShareBreadth": {
-    "rising": 1298,
-    "falling": 1900,
-    "flat": 96,
-    "total": 3294
+    "rising": 2408,
+    "falling": 674,
+    "flat": 173,
+    "total": 3255
   },
   "aShareStatus": {
     "configured": false,
     "isTradingDay": null,
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "limited": false
   },
   "overview": {
     "shanghai": {
       "code": "s_sh000001",
       "name": "��ָ֤��",
-      "price": 3653.22,
-      "change": -0.58,
+      "price": 3667.76,
+      "change": 0.4,
       "source": "腾讯财经公开行情"
     },
     "shenzhen": {
       "code": "s_sz399001",
       "name": "��֤��ָ",
-      "price": 11001.46,
-      "change": -1.37,
+      "price": 11062.43,
+      "change": 0.55,
       "source": "腾讯财经公开行情"
     },
     "usdcny": null
@@ -318,5 +318,5 @@
     "sectors": "fulfilled",
     "breadth": "fulfilled"
   },
-  "refreshedAt": "2026-12-01T17:18:24.672Z"
+  "refreshedAt": "2026-12-02T22:39:23.047Z"
 }
