@@ -9,8 +9,8 @@
       "unit": "美元/盎司",
       "color": "#d97706",
       "favorite": true,
-      "price": 3784.1499,
-      "change": 0.56,
+      "price": 3785.8799,
+      "change": 0.66,
       "source": "Gold-API公开现货报价",
       "delayed": true,
       "unavailable": false
@@ -24,8 +24,8 @@
       "unit": "美元/盎司",
       "color": "#b7c4cf",
       "favorite": true,
-      "price": 46.0645,
-      "change": -0.06,
+      "price": 45.7265,
+      "change": 1.74,
       "source": "Gold-API公开现货报价",
       "delayed": true,
       "unavailable": false
@@ -62,223 +62,223 @@
   ],
   "sectors": [
     {
-      "name": "人力资源服务",
+      "name": "其他数字媒体",
       "group": "other",
-      "change": 6.58,
+      "change": 7.99,
       "heat": 99,
-      "flow": 0.4,
+      "flow": 3.3,
+      "breadth": "2/2"
+    },
+    {
+      "name": "其他金属新材料",
+      "group": "other",
+      "change": 7.61,
+      "heat": 99,
+      "flow": 3.5,
+      "breadth": "21/21"
+    },
+    {
+      "name": "会展服务",
+      "group": "other",
+      "change": 7.02,
+      "heat": 99,
+      "flow": -0.1,
       "breadth": "3/3"
     },
     {
-      "name": "白酒Ⅲ",
-      "group": "other",
-      "change": 4.22,
+      "name": "航天装备Ⅲ",
+      "group": "defense",
+      "change": 6.96,
       "heat": 99,
-      "flow": 16.2,
-      "breadth": "20/20"
+      "flow": 4.5,
+      "breadth": "9/9"
     },
     {
-      "name": "白酒Ⅱ",
-      "group": "other",
-      "change": 4.22,
+      "name": "航天装备Ⅱ",
+      "group": "defense",
+      "change": 6.96,
       "heat": 99,
-      "flow": 16.2,
-      "breadth": "20/20"
+      "flow": 4.5,
+      "breadth": "9/9"
     },
     {
-      "name": "医美服务",
+      "name": "黄金",
       "group": "other",
-      "change": 4.09,
-      "heat": 83,
-      "flow": 0.5,
-      "breadth": "1/2"
+      "change": 6.92,
+      "heat": 99,
+      "flow": 12,
+      "breadth": "10/10"
+    },
+    {
+      "name": "水产养殖",
+      "group": "other",
+      "change": 6.83,
+      "heat": 99,
+      "flow": 4.3,
+      "breadth": "4/4"
     },
     {
       "name": "餐饮",
       "group": "other",
-      "change": 3.79,
-      "heat": 81,
-      "flow": 0.9,
+      "change": 6.69,
+      "heat": 99,
+      "flow": 0.4,
       "breadth": "4/4"
     },
     {
-      "name": "冰洗",
+      "name": "贵金属",
       "group": "other",
-      "change": 3.44,
-      "heat": 79,
-      "flow": 1.2,
-      "breadth": "5/7"
+      "change": 6.61,
+      "heat": 99,
+      "flow": 15.4,
+      "breadth": "13/13"
     },
     {
-      "name": "品牌化妆品",
-      "group": "other",
-      "change": 3.39,
-      "heat": 78,
-      "flow": 0.5,
-      "breadth": "7/7"
+      "name": "航空装备Ⅲ",
+      "group": "defense",
+      "change": 5.91,
+      "heat": 99,
+      "flow": 4.8,
+      "breadth": "48/49"
     },
     {
-      "name": "酒店餐饮",
-      "group": "other",
-      "change": 3.04,
-      "heat": 75,
-      "flow": 1.2,
-      "breadth": "10/10"
+      "name": "航空装备Ⅱ",
+      "group": "defense",
+      "change": 5.91,
+      "heat": 99,
+      "flow": 4.8,
+      "breadth": "48/49"
     },
     {
-      "name": "防水材料",
-      "group": "other",
-      "change": 3.03,
-      "heat": 75,
-      "flow": 0.8,
-      "breadth": "3/3"
+      "name": "航天航空",
+      "group": "defense",
+      "change": 5.85,
+      "heat": 99,
+      "flow": 9.4,
+      "breadth": "65/66"
     },
     {
-      "name": "啤酒",
-      "group": "other",
-      "change": 2.98,
-      "heat": 75,
-      "flow": -1,
-      "breadth": "5/7"
+      "name": "军工电子Ⅲ",
+      "group": "defense",
+      "change": 5.57,
+      "heat": 99,
+      "flow": 8.8,
+      "breadth": "60/61"
     },
     {
-      "name": "软饮料",
-      "group": "other",
-      "change": 2.95,
-      "heat": 74,
-      "flow": 0.9,
-      "breadth": "7/8"
+      "name": "军工电子Ⅱ",
+      "group": "defense",
+      "change": 5.57,
+      "heat": 99,
+      "flow": 8.8,
+      "breadth": "60/61"
     },
     {
-      "name": "医院",
-      "group": "other",
-      "change": 2.93,
-      "heat": 81,
+      "name": "国防军工",
+      "group": "defense",
+      "change": 5.55,
+      "heat": 99,
+      "flow": 21.3,
+      "breadth": "139/141"
+    },
+    {
+      "name": "半导体材料",
+      "group": "tech",
+      "change": 5,
+      "heat": 97,
+      "flow": 7.1,
+      "breadth": "32/32"
+    },
+    {
+      "name": "半导体",
+      "group": "tech",
+      "change": 4.84,
+      "heat": 99,
+      "flow": 103.3,
+      "breadth": "180/188"
+    },
+    {
+      "name": "商业航天",
+      "group": "defense",
+      "change": 4.82,
+      "heat": 99,
+      "flow": 43.3,
+      "breadth": "322/333"
+    },
+    {
+      "name": "综合电力设备商",
+      "group": "cycle",
+      "change": 4.72,
+      "heat": 92,
+      "flow": 3.9,
+      "breadth": "2/2"
+    },
+    {
+      "name": "军工",
+      "group": "defense",
+      "change": 4.59,
+      "heat": 99,
+      "flow": 34.4,
+      "breadth": "426/447"
+    },
+    {
+      "name": "第三代半导体",
+      "group": "tech",
+      "change": 4.59,
+      "heat": 99,
+      "flow": 34.9,
+      "breadth": "120/123"
+    },
+    {
+      "name": "通用航空",
+      "group": "defense",
+      "change": 4.46,
+      "heat": 93,
       "flow": 7.5,
-      "breadth": "10/14"
+      "breadth": "32/36"
     },
     {
-      "name": "非白酒",
-      "group": "other",
-      "change": 2.91,
-      "heat": 74,
-      "flow": 1.2,
-      "breadth": "12/18"
+      "name": "半导体概念",
+      "group": "tech",
+      "change": 4.29,
+      "heat": 99,
+      "flow": 143.7,
+      "breadth": "537/561"
     },
     {
-      "name": "其他酒类",
-      "group": "other",
-      "change": 2.87,
-      "heat": 75,
-      "flow": 2.1,
-      "breadth": "7/11"
-    },
-    {
-      "name": "航空机场",
-      "group": "defense",
-      "change": 1.42,
-      "heat": 63,
-      "flow": 1.5,
-      "breadth": "10/13"
-    },
-    {
-      "name": "煤炭开采",
-      "group": "cycle",
-      "change": 1.21,
-      "heat": 62,
-      "flow": 2.2,
-      "breadth": "22/25"
-    },
-    {
-      "name": "航空运输",
-      "group": "defense",
-      "change": 1.17,
-      "heat": 61,
-      "flow": 1.2,
-      "breadth": "6/8"
-    },
-    {
-      "name": "保险Ⅲ",
-      "group": "finance",
-      "change": 0.99,
-      "heat": 60,
-      "flow": 2,
-      "breadth": "5/5"
-    },
-    {
-      "name": "保险Ⅱ",
-      "group": "finance",
-      "change": 0.99,
-      "heat": 60,
-      "flow": 2,
-      "breadth": "5/5"
-    },
-    {
-      "name": "油气及炼化工程",
-      "group": "cycle",
-      "change": 0.9,
-      "heat": 58,
-      "flow": -0.4,
-      "breadth": "3/6"
-    },
-    {
-      "name": "炼油化工",
-      "group": "cycle",
-      "change": 0.74,
-      "heat": 56,
-      "flow": 0.1,
-      "breadth": "7/10"
-    },
-    {
-      "name": "磷肥及磷化工",
-      "group": "cycle",
-      "change": 0.71,
-      "heat": 56,
-      "flow": 0.3,
-      "breadth": "6/9"
-    },
-    {
-      "name": "保险重仓",
-      "group": "finance",
-      "change": 0.21,
-      "heat": 56,
-      "flow": 4.2,
-      "breadth": "43/67"
-    },
-    {
-      "name": "参股保险",
-      "group": "finance",
-      "change": 0.16,
-      "heat": 53,
-      "flow": -1.5,
-      "breadth": "41/71"
+      "name": "第四代半导体",
+      "group": "tech",
+      "change": 4.18,
+      "heat": 84,
+      "flow": 0.5,
+      "breadth": "4/4"
     }
   ],
   "aShareBreadth": {
-    "rising": 1534,
-    "falling": 3489,
-    "flat": 133,
-    "total": 5156
+    "rising": 3983,
+    "falling": 0,
+    "flat": 26,
+    "total": 4009
   },
   "aShareStatus": {
     "configured": false,
     "isTradingDay": null,
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "limited": false
   },
   "overview": {
     "shanghai": {
       "code": "s_sh000001",
       "name": "��ָ֤��",
-      "price": 3600.62,
-      "change": -0.5,
+      "price": 3639.59,
+      "change": 1.08,
       "source": "腾讯财经公开行情"
     },
     "shenzhen": {
       "code": "s_sz399001",
       "name": "��֤��ָ",
-      "price": 10599.24,
-      "change": -0.95,
+      "price": 10768.18,
+      "change": 1.59,
       "source": "腾讯财经公开行情"
     },
     "usdcny": null
@@ -318,5 +318,5 @@
     "sectors": "fulfilled",
     "breadth": "fulfilled"
   },
-  "refreshedAt": "2026-12-07T09:44:32.855Z"
+  "refreshedAt": "2026-12-08T11:49:08.027Z"
 }
