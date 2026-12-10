@@ -9,9 +9,9 @@
       "unit": "美元/盎司",
       "color": "#d97706",
       "favorite": true,
-      "price": 3775.95,
-      "change": 0.08,
-      "source": "Gold-API公开现货报价",
+      "price": 3785.53,
+      "change": -1.3,
+      "source": "XAUS公开日频黄金现货",
       "delayed": true,
       "unavailable": false
     },
@@ -24,9 +24,9 @@
       "unit": "美元/盎司",
       "color": "#b7c4cf",
       "favorite": true,
-      "price": 45.3325,
-      "change": 0.18,
-      "source": "Gold-API公开现货报价",
+      "price": 57.574,
+      "change": 0.04,
+      "source": "XAUS公开48小时白银现货分时",
       "delayed": true,
       "unavailable": false
     },
@@ -39,8 +39,8 @@
       "unit": "美元/桶",
       "color": "#155eef",
       "favorite": true,
-      "price": 86.72,
-      "change": 4.77,
+      "price": 84.21,
+      "change": 0.75,
       "source": "FRED公开日频商品价格",
       "delayed": true,
       "unavailable": false
@@ -62,223 +62,223 @@
   ],
   "sectors": [
     {
+      "name": "旅游零售Ⅲ",
+      "group": "other",
+      "change": 7.98,
+      "heat": 99,
+      "flow": 3.5,
+      "breadth": "2/2"
+    },
+    {
+      "name": "旅游零售Ⅱ",
+      "group": "other",
+      "change": 7.98,
+      "heat": 99,
+      "flow": 3.5,
+      "breadth": "2/2"
+    },
+    {
       "name": "自然景区",
       "group": "other",
-      "change": 2.86,
-      "heat": 75,
-      "flow": 1.7,
-      "breadth": "12/12"
+      "change": 7.13,
+      "heat": 99,
+      "flow": 3.1,
+      "breadth": "13/13"
     },
     {
-      "name": "院线",
+      "name": "其他医疗服务",
       "group": "other",
-      "change": 2.69,
-      "heat": 73,
-      "flow": 1.4,
-      "breadth": "4/4"
+      "change": 7.07,
+      "heat": 99,
+      "flow": 1,
+      "breadth": "5/5"
     },
     {
-      "name": "林业Ⅲ",
+      "name": "人工景区",
       "group": "other",
-      "change": 2.1,
-      "heat": 72,
-      "flow": 5.4,
-      "breadth": "2/4"
-    },
-    {
-      "name": "林业Ⅱ",
-      "group": "other",
-      "change": 2.1,
-      "heat": 72,
-      "flow": 5.4,
-      "breadth": "2/4"
-    },
-    {
-      "name": "酒店",
-      "group": "other",
-      "change": 1.79,
-      "heat": 64,
-      "flow": 0.1,
-      "breadth": "2/6"
+      "change": 6.25,
+      "heat": 99,
+      "flow": 1.6,
+      "breadth": "5/5"
     },
     {
       "name": "旅游及景区",
       "group": "other",
-      "change": 1.66,
-      "heat": 65,
-      "flow": 1.7,
-      "breadth": "17/26"
+      "change": 6.11,
+      "heat": 99,
+      "flow": 5.5,
+      "breadth": "27/27"
     },
     {
-      "name": "酒店餐饮",
+      "name": "人力资源服务",
       "group": "other",
-      "change": 1.62,
-      "heat": 63,
+      "change": 5.35,
+      "heat": 93,
       "flow": 0.4,
-      "breadth": "4/10"
+      "breadth": "3/3"
     },
     {
-      "name": "电机Ⅲ",
+      "name": "乳品",
       "group": "other",
-      "change": 1.53,
-      "heat": 65,
-      "flow": 2.4,
-      "breadth": "18/27"
+      "change": 5.08,
+      "heat": 95,
+      "flow": 4.5,
+      "breadth": "21/21"
     },
     {
-      "name": "电机Ⅱ",
+      "name": "医美服务",
       "group": "other",
-      "change": 1.53,
-      "heat": 65,
-      "flow": 2.4,
-      "breadth": "18/27"
+      "change": 5,
+      "heat": 91,
+      "flow": 0.6,
+      "breadth": "1/1"
     },
     {
-      "name": "涂料",
+      "name": "医疗美容",
       "group": "other",
-      "change": 1.49,
-      "heat": 62,
-      "flow": 0,
-      "breadth": "1/2"
+      "change": 4.82,
+      "heat": 89,
+      "flow": 0.9,
+      "breadth": "4/4"
     },
     {
       "name": "餐饮",
       "group": "other",
-      "change": 1.36,
-      "heat": 61,
-      "flow": 0.4,
-      "breadth": "2/4"
+      "change": 4.79,
+      "heat": 89,
+      "flow": 0.8,
+      "breadth": "3/4"
     },
     {
-      "name": "油气及炼化工程",
-      "group": "cycle",
-      "change": 1.34,
-      "heat": 61,
-      "flow": -0.2,
-      "breadth": "3/6"
-    },
-    {
-      "name": "金融控股",
+      "name": "医美耗材",
       "group": "other",
-      "change": 1.26,
-      "heat": 62,
-      "flow": 1.9,
-      "breadth": "4/7"
+      "change": 4.7,
+      "heat": 88,
+      "flow": 0.4,
+      "breadth": "3/3"
     },
     {
-      "name": "横向通用软件",
-      "group": "tech",
-      "change": 1.12,
-      "heat": 64,
-      "flow": 4.6,
-      "breadth": "19/34"
+      "name": "水产饲料",
+      "group": "other",
+      "change": 4.6,
+      "heat": 88,
+      "flow": 1.2,
+      "breadth": "4/4"
     },
     {
-      "name": "半导体设备",
-      "group": "tech",
-      "change": 0.87,
-      "heat": 58,
+      "name": "旅游综合",
+      "group": "other",
+      "change": 4.56,
+      "heat": 87,
+      "flow": 0.8,
+      "breadth": "9/9"
+    },
+    {
+      "name": "酒店餐饮",
+      "group": "other",
+      "change": 4.54,
+      "heat": 87,
       "flow": 0.7,
-      "breadth": "15/25"
+      "breadth": "9/10"
     },
     {
-      "name": "股份制银行Ⅲ",
-      "group": "finance",
-      "change": 0.85,
-      "heat": 63,
-      "flow": -5.8,
-      "breadth": "7/9"
+      "name": "饮料乳品",
+      "group": "other",
+      "change": 4.43,
+      "heat": 91,
+      "flow": 5.1,
+      "breadth": "28/29"
     },
     {
-      "name": "炼油化工",
-      "group": "cycle",
-      "change": 0.07,
-      "heat": 51,
+      "name": "酒店",
+      "group": "other",
+      "change": 4.37,
+      "heat": 85,
       "flow": -0.1,
-      "breadth": "3/9"
+      "breadth": "6/6"
     },
     {
-      "name": "银行",
-      "group": "finance",
-      "change": -0.02,
-      "heat": 56,
-      "flow": -6.6,
-      "breadth": "18/40"
+      "name": "预加工食品",
+      "group": "other",
+      "change": 4.27,
+      "heat": 85,
+      "flow": -0.4,
+      "breadth": "11/11"
     },
     {
-      "name": "银行Ⅱ",
-      "group": "finance",
-      "change": -0.02,
-      "heat": 56,
-      "flow": -6.6,
-      "breadth": "18/40"
+      "name": "保健品",
+      "group": "other",
+      "change": 4.21,
+      "heat": 84,
+      "flow": 0.6,
+      "breadth": "9/9"
     },
     {
-      "name": "第四代半导体",
-      "group": "tech",
-      "change": -0.25,
-      "heat": 48,
-      "flow": -0.1,
-      "breadth": "2/4"
+      "name": "零食",
+      "group": "other",
+      "change": 4.19,
+      "heat": 84,
+      "flow": 0.1,
+      "breadth": "11/11"
     },
     {
-      "name": "石油石化",
-      "group": "cycle",
-      "change": -0.26,
-      "heat": 49,
-      "flow": 0.7,
-      "breadth": "15/48"
-    },
-    {
-      "name": "参股保险",
-      "group": "finance",
-      "change": -0.42,
-      "heat": 53,
-      "flow": -6,
-      "breadth": "20/71"
-    },
-    {
-      "name": "半导体",
-      "group": "tech",
-      "change": -0.43,
-      "heat": 49,
-      "flow": -2.3,
-      "breadth": "58/188"
+      "name": "教育运营及其他",
+      "group": "other",
+      "change": 4.12,
+      "heat": 83,
+      "flow": 0,
+      "breadth": "1/1"
     },
     {
       "name": "半导体材料",
       "group": "tech",
-      "change": -0.43,
-      "heat": 51,
-      "flow": -4.4,
-      "breadth": "7/32"
+      "change": 3.99,
+      "heat": 99,
+      "flow": 17,
+      "breadth": "30/32"
+    },
+    {
+      "name": "半导体设备",
+      "group": "tech",
+      "change": 2.56,
+      "heat": 88,
+      "flow": 48.2,
+      "breadth": "21/25"
+    },
+    {
+      "name": "磷化工",
+      "group": "cycle",
+      "change": 1.89,
+      "heat": 67,
+      "flow": 1.4,
+      "breadth": "45/47"
     }
   ],
   "aShareBreadth": {
-    "rising": 993,
-    "falling": 4073,
-    "flat": 90,
+    "rising": 4362,
+    "falling": 680,
+    "flat": 114,
     "total": 5156
   },
   "aShareStatus": {
     "configured": false,
     "isTradingDay": null,
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "limited": false
   },
   "overview": {
     "shanghai": {
       "code": "s_sh000001",
       "name": "��ָ֤��",
-      "price": 3635.07,
-      "change": -0.12,
+      "price": 3652.71,
+      "change": 0.49,
       "source": "腾讯财经公开行情"
     },
     "shenzhen": {
       "code": "s_sz399001",
       "name": "��֤��ָ",
-      "price": 10667.45,
-      "change": -0.94,
+      "price": 10795.1,
+      "change": 1.2,
       "source": "腾讯财经公开行情"
     },
     "usdcny": null
@@ -318,5 +318,5 @@
     "sectors": "fulfilled",
     "breadth": "fulfilled"
   },
-  "refreshedAt": "2026-12-09T12:39:42.161Z"
+  "refreshedAt": "2026-12-10T15:19:14.335Z"
 }
