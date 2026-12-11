@@ -9,9 +9,9 @@
       "unit": "美元/盎司",
       "color": "#d97706",
       "favorite": true,
-      "price": 3785.53,
-      "change": -1.3,
-      "source": "XAUS公开日频黄金现货",
+      "price": 3709,
+      "change": -0.31,
+      "source": "Gold-API公开现货报价",
       "delayed": true,
       "unavailable": false
     },
@@ -24,9 +24,9 @@
       "unit": "美元/盎司",
       "color": "#b7c4cf",
       "favorite": true,
-      "price": 57.574,
-      "change": 0.04,
-      "source": "XAUS公开48小时白银现货分时",
+      "price": 43.1,
+      "change": -2.54,
+      "source": "Gold-API公开现货报价",
       "delayed": true,
       "unavailable": false
     },
@@ -62,223 +62,223 @@
   ],
   "sectors": [
     {
-      "name": "旅游零售Ⅲ",
+      "name": "其他养殖",
       "group": "other",
-      "change": 7.98,
-      "heat": 99,
-      "flow": 3.5,
-      "breadth": "2/2"
-    },
-    {
-      "name": "旅游零售Ⅱ",
-      "group": "other",
-      "change": 7.98,
-      "heat": 99,
-      "flow": 3.5,
-      "breadth": "2/2"
-    },
-    {
-      "name": "自然景区",
-      "group": "other",
-      "change": 7.13,
-      "heat": 99,
-      "flow": 3.1,
-      "breadth": "13/13"
-    },
-    {
-      "name": "其他医疗服务",
-      "group": "other",
-      "change": 7.07,
+      "change": 8.46,
       "heat": 99,
       "flow": 1,
-      "breadth": "5/5"
-    },
-    {
-      "name": "人工景区",
-      "group": "other",
-      "change": 6.25,
-      "heat": 99,
-      "flow": 1.6,
-      "breadth": "5/5"
-    },
-    {
-      "name": "旅游及景区",
-      "group": "other",
-      "change": 6.11,
-      "heat": 99,
-      "flow": 5.5,
-      "breadth": "27/27"
-    },
-    {
-      "name": "人力资源服务",
-      "group": "other",
-      "change": 5.35,
-      "heat": 93,
-      "flow": 0.4,
       "breadth": "3/3"
     },
     {
-      "name": "乳品",
+      "name": "院线",
       "group": "other",
-      "change": 5.08,
-      "heat": 95,
-      "flow": 4.5,
-      "breadth": "21/21"
-    },
-    {
-      "name": "医美服务",
-      "group": "other",
-      "change": 5,
-      "heat": 91,
-      "flow": 0.6,
-      "breadth": "1/1"
-    },
-    {
-      "name": "医疗美容",
-      "group": "other",
-      "change": 4.82,
-      "heat": 89,
+      "change": 5.14,
+      "heat": 92,
       "flow": 0.9,
       "breadth": "4/4"
     },
     {
+      "name": "人工景区",
+      "group": "other",
+      "change": 4.76,
+      "heat": 89,
+      "flow": 0.7,
+      "breadth": "5/5"
+    },
+    {
+      "name": "清洁小家电",
+      "group": "other",
+      "change": 4.73,
+      "heat": 96,
+      "flow": -8.4,
+      "breadth": "9/9"
+    },
+    {
+      "name": "蓄电池及其他电池",
+      "group": "other",
+      "change": 4.64,
+      "heat": 89,
+      "flow": 1.8,
+      "breadth": "7/9"
+    },
+    {
+      "name": "鞋帽及其他",
+      "group": "other",
+      "change": 4.35,
+      "heat": 85,
+      "flow": 0.2,
+      "breadth": "10/11"
+    },
+    {
+      "name": "培训教育",
+      "group": "other",
+      "change": 4.34,
+      "heat": 86,
+      "flow": 1.5,
+      "breadth": "11/12"
+    },
+    {
       "name": "餐饮",
       "group": "other",
-      "change": 4.79,
-      "heat": 89,
-      "flow": 0.8,
-      "breadth": "3/4"
-    },
-    {
-      "name": "医美耗材",
-      "group": "other",
-      "change": 4.7,
-      "heat": 88,
-      "flow": 0.4,
-      "breadth": "3/3"
-    },
-    {
-      "name": "水产饲料",
-      "group": "other",
-      "change": 4.6,
-      "heat": 88,
-      "flow": 1.2,
+      "change": 4.19,
+      "heat": 85,
+      "flow": 1.3,
       "breadth": "4/4"
     },
     {
-      "name": "旅游综合",
+      "name": "厨房小家电",
       "group": "other",
-      "change": 4.56,
-      "heat": 87,
-      "flow": 0.8,
-      "breadth": "9/9"
-    },
-    {
-      "name": "酒店餐饮",
-      "group": "other",
-      "change": 4.54,
-      "heat": 87,
-      "flow": 0.7,
-      "breadth": "9/10"
-    },
-    {
-      "name": "饮料乳品",
-      "group": "other",
-      "change": 4.43,
-      "heat": 91,
-      "flow": 5.1,
-      "breadth": "28/29"
-    },
-    {
-      "name": "酒店",
-      "group": "other",
-      "change": 4.37,
+      "change": 4.19,
       "heat": 85,
-      "flow": -0.1,
+      "flow": -1,
+      "breadth": "10/11"
+    },
+    {
+      "name": "冰洗",
+      "group": "other",
+      "change": 4.17,
+      "heat": 85,
+      "flow": 1.2,
+      "breadth": "7/7"
+    },
+    {
+      "name": "小家电",
+      "group": "other",
+      "change": 4.08,
+      "heat": 92,
+      "flow": -9.2,
+      "breadth": "22/24"
+    },
+    {
+      "name": "百货",
+      "group": "other",
+      "change": 4.08,
+      "heat": 86,
+      "flow": 3.4,
+      "breadth": "19/19"
+    },
+    {
+      "name": "农业综合Ⅲ",
+      "group": "other",
+      "change": 3.96,
+      "heat": 82,
+      "flow": 0.1,
+      "breadth": "3/3"
+    },
+    {
+      "name": "农业综合Ⅱ",
+      "group": "other",
+      "change": 3.96,
+      "heat": 82,
+      "flow": 0.1,
+      "breadth": "3/3"
+    },
+    {
+      "name": "其他运输设备",
+      "group": "other",
+      "change": 3.95,
+      "heat": 83,
+      "flow": -1.8,
+      "breadth": "11/11"
+    },
+    {
+      "name": "厨房电器",
+      "group": "other",
+      "change": 3.78,
+      "heat": 80,
+      "flow": 0.2,
       "breadth": "6/6"
     },
     {
-      "name": "预加工食品",
+      "name": "白色家电",
       "group": "other",
-      "change": 4.27,
-      "heat": 85,
-      "flow": -0.4,
+      "change": 3.77,
+      "heat": 82,
+      "flow": 2.1,
       "breadth": "11/11"
     },
     {
-      "name": "保健品",
+      "name": "体育Ⅲ",
       "group": "other",
-      "change": 4.21,
-      "heat": 84,
-      "flow": 0.6,
-      "breadth": "9/9"
+      "change": 3.63,
+      "heat": 79,
+      "flow": 0.2,
+      "breadth": "3/3"
     },
     {
-      "name": "零食",
+      "name": "体育Ⅱ",
       "group": "other",
-      "change": 4.19,
-      "heat": 84,
-      "flow": 0.1,
-      "breadth": "11/11"
+      "change": 3.63,
+      "heat": 79,
+      "flow": 0.2,
+      "breadth": "3/3"
     },
     {
-      "name": "教育运营及其他",
-      "group": "other",
-      "change": 4.12,
-      "heat": 83,
-      "flow": 0,
-      "breadth": "1/1"
+      "name": "航空运输",
+      "group": "defense",
+      "change": 2.52,
+      "heat": 74,
+      "flow": 3.5,
+      "breadth": "8/9"
     },
     {
-      "name": "半导体材料",
-      "group": "tech",
-      "change": 3.99,
-      "heat": 99,
-      "flow": 17,
-      "breadth": "30/32"
-    },
-    {
-      "name": "半导体设备",
-      "group": "tech",
-      "change": 2.56,
-      "heat": 88,
-      "flow": 48.2,
-      "breadth": "21/25"
-    },
-    {
-      "name": "磷化工",
+      "name": "氟化工",
       "group": "cycle",
-      "change": 1.89,
-      "heat": 67,
-      "flow": 1.4,
-      "breadth": "45/47"
+      "change": 2.15,
+      "heat": 71,
+      "flow": 3.8,
+      "breadth": "8/10"
+    },
+    {
+      "name": "电力",
+      "group": "cycle",
+      "change": 1.61,
+      "heat": 81,
+      "flow": 17.9,
+      "breadth": "92/107"
+    },
+    {
+      "name": "航空机场",
+      "group": "defense",
+      "change": 1.54,
+      "heat": 66,
+      "flow": 3.2,
+      "breadth": "11/14"
+    },
+    {
+      "name": "绿色电力",
+      "group": "cycle",
+      "change": 0.94,
+      "heat": 61,
+      "flow": 3.1,
+      "breadth": "131/178"
     }
   ],
   "aShareBreadth": {
-    "rising": 4362,
-    "falling": 680,
-    "flat": 114,
-    "total": 5156
+    "rising": 2837,
+    "falling": 2153,
+    "flat": 163,
+    "total": 5153
   },
   "aShareStatus": {
     "configured": false,
     "isTradingDay": null,
-    "date": "2026-12-10",
+    "date": "2026-12-12",
     "limited": false
   },
   "overview": {
     "shanghai": {
       "code": "s_sh000001",
       "name": "��ָ֤��",
-      "price": 3652.71,
-      "change": 0.49,
+      "price": 3629.1,
+      "change": -0.65,
       "source": "腾讯财经公开行情"
     },
     "shenzhen": {
       "code": "s_sz399001",
       "name": "��֤��ָ",
-      "price": 10795.1,
-      "change": 1.2,
+      "price": 10684.36,
+      "change": -1.03,
       "source": "腾讯财经公开行情"
     },
     "usdcny": null
@@ -318,5 +318,5 @@
     "sectors": "fulfilled",
     "breadth": "fulfilled"
   },
-  "refreshedAt": "2026-12-10T15:19:14.335Z"
+  "refreshedAt": "2026-12-11T16:18:38.079Z"
 }
