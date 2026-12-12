@@ -9,8 +9,8 @@
       "unit": "美元/盎司",
       "color": "#d97706",
       "favorite": true,
-      "price": 3709,
-      "change": -0.31,
+      "price": 3731.4199,
+      "change": 0.23,
       "source": "Gold-API公开现货报价",
       "delayed": true,
       "unavailable": false
@@ -24,8 +24,8 @@
       "unit": "美元/盎司",
       "color": "#b7c4cf",
       "favorite": true,
-      "price": 43.1,
-      "change": -2.54,
+      "price": 43.8455,
+      "change": -0.86,
       "source": "Gold-API公开现货报价",
       "delayed": true,
       "unavailable": false
@@ -318,5 +318,5 @@
     "sectors": "fulfilled",
     "breadth": "fulfilled"
   },
-  "refreshedAt": "2026-12-11T16:18:38.079Z"
+  "refreshedAt": "2026-12-12T15:32:09.320Z"
 }
