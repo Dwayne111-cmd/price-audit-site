@@ -9,8 +9,8 @@
       "unit": "美元/盎司",
       "color": "#d97706",
       "favorite": true,
-      "price": 3731.4199,
-      "change": 0.23,
+      "price": 3679.8799,
+      "change": -1.21,
       "source": "Gold-API公开现货报价",
       "delayed": true,
       "unavailable": false
@@ -24,8 +24,8 @@
       "unit": "美元/盎司",
       "color": "#b7c4cf",
       "favorite": true,
-      "price": 43.8455,
-      "change": -0.86,
+      "price": 42.4485,
+      "change": -2.63,
       "source": "Gold-API公开现货报价",
       "delayed": true,
       "unavailable": false
@@ -263,22 +263,22 @@
   "aShareStatus": {
     "configured": false,
     "isTradingDay": null,
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "limited": false
   },
   "overview": {
     "shanghai": {
       "code": "s_sh000001",
       "name": "��ָ֤��",
-      "price": 3629.1,
-      "change": -0.65,
+      "price": 3632.59,
+      "change": 0.1,
       "source": "腾讯财经公开行情"
     },
     "shenzhen": {
       "code": "s_sz399001",
       "name": "��֤��ָ",
-      "price": 10684.36,
-      "change": -1.03,
+      "price": 10748.88,
+      "change": 0.6,
       "source": "腾讯财经公开行情"
     },
     "usdcny": null
@@ -302,21 +302,21 @@
     "history:silver:6M": "reused-previous: 国际银价 XAUS intraday history has insufficient points.",
     "history:silver:1Y": "reused-previous: 国际银价 XAUS intraday history has insufficient points.",
     "history:silver:2Y": "reused-previous: 国际银价 XAUS intraday history has insufficient points.",
-    "history:wti:1D": "fulfilled",
-    "history:wti:5D": "fulfilled",
-    "history:wti:1M": "fulfilled",
-    "history:wti:6M": "fulfilled",
-    "history:wti:1Y": "fulfilled",
-    "history:wti:2Y": "fulfilled",
-    "history:copper:1D": "fulfilled",
-    "history:copper:5D": "fulfilled",
-    "history:copper:1M": "fulfilled",
-    "history:copper:6M": "fulfilled",
-    "history:copper:1Y": "fulfilled",
-    "history:copper:2Y": "fulfilled",
+    "history:wti:1D": "reused-previous: This operation was aborted",
+    "history:wti:5D": "reused-previous: This operation was aborted",
+    "history:wti:1M": "reused-previous: This operation was aborted",
+    "history:wti:6M": "reused-previous: This operation was aborted",
+    "history:wti:1Y": "reused-previous: This operation was aborted",
+    "history:wti:2Y": "reused-previous: This operation was aborted",
+    "history:copper:1D": "reused-previous: This operation was aborted",
+    "history:copper:5D": "reused-previous: This operation was aborted",
+    "history:copper:1M": "reused-previous: This operation was aborted",
+    "history:copper:6M": "reused-previous: This operation was aborted",
+    "history:copper:1Y": "reused-previous: This operation was aborted",
+    "history:copper:2Y": "reused-previous: This operation was aborted",
     "overview": "fulfilled",
-    "sectors": "fulfilled",
-    "breadth": "fulfilled"
+    "sectors": "rejected",
+    "breadth": "rejected"
   },
-  "refreshedAt": "2026-12-13T14:21:45.524Z"
+  "refreshedAt": "2026-12-14T15:32:22.879Z"
 }
