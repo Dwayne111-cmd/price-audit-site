@@ -9,8 +9,8 @@
       "unit": "美元/盎司",
       "color": "#d97706",
       "favorite": true,
-      "price": 3657.75,
-      "change": -1.67,
+      "price": 3651.21,
+      "change": -0.28,
       "source": "Gold-API公开现货报价",
       "delayed": true,
       "unavailable": false
@@ -24,8 +24,8 @@
       "unit": "美元/盎司",
       "color": "#b7c4cf",
       "favorite": true,
-      "price": 42.9065,
-      "change": -1.29,
+      "price": 42.937,
+      "change": -0.22,
       "source": "Gold-API公开现货报价",
       "delayed": true,
       "unavailable": false
@@ -39,8 +39,8 @@
       "unit": "美元/桶",
       "color": "#155eef",
       "favorite": true,
-      "price": 84.21,
-      "change": 0.75,
+      "price": 77.73,
+      "change": -1.84,
       "source": "FRED公开日频商品价格",
       "delayed": true,
       "unavailable": false
@@ -53,8 +53,8 @@
       "unit": "美元/吨",
       "color": "#b45309",
       "favorite": false,
-      "price": 14507.97,
-      "change": 0.24,
+      "price": 13108.56,
+      "change": -9.65,
       "source": "FRED公开月频商品价格",
       "delayed": true,
       "unavailable": false
@@ -263,22 +263,22 @@
   "aShareStatus": {
     "configured": false,
     "isTradingDay": null,
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "limited": false
   },
   "overview": {
     "shanghai": {
       "code": "s_sh000001",
       "name": "��ָ֤��",
-      "price": 3619.74,
-      "change": 0.1,
+      "price": 3624.26,
+      "change": 0.12,
       "source": "腾讯财经公开行情"
     },
     "shenzhen": {
       "code": "s_sz399001",
       "name": "��֤��ָ",
-      "price": 10722.55,
-      "change": -0.84,
+      "price": 10833.03,
+      "change": 1.03,
       "source": "腾讯财经公开行情"
     },
     "usdcny": null
@@ -302,21 +302,21 @@
     "history:silver:6M": "reused-previous: 国际银价 XAUS intraday history has insufficient points.",
     "history:silver:1Y": "reused-previous: 国际银价 XAUS intraday history has insufficient points.",
     "history:silver:2Y": "reused-previous: 国际银价 XAUS intraday history has insufficient points.",
-    "history:wti:1D": "reused-previous: This operation was aborted",
-    "history:wti:5D": "reused-previous: This operation was aborted",
-    "history:wti:1M": "reused-previous: This operation was aborted",
-    "history:wti:6M": "reused-previous: This operation was aborted",
-    "history:wti:1Y": "reused-previous: This operation was aborted",
-    "history:wti:2Y": "reused-previous: This operation was aborted",
-    "history:copper:1D": "reused-previous: This operation was aborted",
-    "history:copper:5D": "reused-previous: This operation was aborted",
-    "history:copper:1M": "reused-previous: This operation was aborted",
-    "history:copper:6M": "reused-previous: This operation was aborted",
-    "history:copper:1Y": "reused-previous: This operation was aborted",
-    "history:copper:2Y": "reused-previous: This operation was aborted",
+    "history:wti:1D": "fulfilled",
+    "history:wti:5D": "fulfilled",
+    "history:wti:1M": "fulfilled",
+    "history:wti:6M": "fulfilled",
+    "history:wti:1Y": "fulfilled",
+    "history:wti:2Y": "fulfilled",
+    "history:copper:1D": "fulfilled",
+    "history:copper:5D": "fulfilled",
+    "history:copper:1M": "fulfilled",
+    "history:copper:6M": "fulfilled",
+    "history:copper:1Y": "fulfilled",
+    "history:copper:2Y": "fulfilled",
     "overview": "fulfilled",
-    "sectors": "fulfilled",
-    "breadth": "fulfilled"
+    "sectors": "rejected",
+    "breadth": "rejected"
   },
-  "refreshedAt": "2026-12-20T06:10:44.959Z"
+  "refreshedAt": "2026-12-21T07:10:27.949Z"
 }
