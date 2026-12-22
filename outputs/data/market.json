@@ -9,8 +9,8 @@
       "unit": "美元/盎司",
       "color": "#d97706",
       "favorite": true,
-      "price": 3651.21,
-      "change": -0.28,
+      "price": 3598.3601,
+      "change": -0.65,
       "source": "Gold-API公开现货报价",
       "delayed": true,
       "unavailable": false
@@ -24,8 +24,8 @@
       "unit": "美元/盎司",
       "color": "#b7c4cf",
       "favorite": true,
-      "price": 42.937,
-      "change": -0.22,
+      "price": 41.427,
+      "change": -1.79,
       "source": "Gold-API公开现货报价",
       "delayed": true,
       "unavailable": false
@@ -263,22 +263,22 @@
   "aShareStatus": {
     "configured": false,
     "isTradingDay": null,
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "limited": false
   },
   "overview": {
     "shanghai": {
       "code": "s_sh000001",
       "name": "��ָ֤��",
-      "price": 3624.26,
-      "change": 0.12,
+      "price": 3603.06,
+      "change": -0.58,
       "source": "腾讯财经公开行情"
     },
     "shenzhen": {
       "code": "s_sz399001",
       "name": "��֤��ָ",
-      "price": 10833.03,
-      "change": 1.03,
+      "price": 10621.37,
+      "change": -1.95,
       "source": "腾讯财经公开行情"
     },
     "usdcny": null
@@ -318,5 +318,5 @@
     "sectors": "rejected",
     "breadth": "rejected"
   },
-  "refreshedAt": "2026-12-21T07:10:27.949Z"
+  "refreshedAt": "2026-12-22T07:29:57.389Z"
 }
