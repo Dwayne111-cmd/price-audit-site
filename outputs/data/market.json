@@ -9,8 +9,8 @@
       "unit": "美元/盎司",
       "color": "#d97706",
       "favorite": true,
-      "price": 3595.98,
-      "change": 0.02,
+      "price": 3652.4299,
+      "change": 1.36,
       "source": "Gold-API公开现货报价",
       "delayed": true,
       "unavailable": false
@@ -24,8 +24,8 @@
       "unit": "美元/盎司",
       "color": "#b7c4cf",
       "favorite": true,
-      "price": 41.164,
-      "change": -0.18,
+      "price": 42.4405,
+      "change": 1.91,
       "source": "Gold-API公开现货报价",
       "delayed": true,
       "unavailable": false
@@ -39,8 +39,8 @@
       "unit": "美元/桶",
       "color": "#155eef",
       "favorite": true,
-      "price": 77.73,
-      "change": -1.84,
+      "price": 86.64,
+      "change": 2.57,
       "source": "FRED公开日频商品价格",
       "delayed": true,
       "unavailable": false
@@ -263,22 +263,22 @@
   "aShareStatus": {
     "configured": false,
     "isTradingDay": null,
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "limited": false
   },
   "overview": {
     "shanghai": {
       "code": "s_sh000001",
       "name": "��ָ֤��",
-      "price": 3578.63,
-      "change": -0.68,
+      "price": 3583.72,
+      "change": 0.14,
       "source": "腾讯财经公开行情"
     },
     "shenzhen": {
       "code": "s_sz399001",
       "name": "��֤��ָ",
-      "price": 10437.29,
-      "change": -1.73,
+      "price": 10478.06,
+      "change": 0.39,
       "source": "腾讯财经公开行情"
     },
     "usdcny": null
@@ -290,18 +290,18 @@
     "indexes": "腾讯财经公开行情"
   },
   "health": {
-    "history:gold:1D": "fulfilled",
-    "history:gold:5D": "fulfilled",
-    "history:gold:1M": "fulfilled",
-    "history:gold:6M": "fulfilled",
-    "history:gold:1Y": "fulfilled",
-    "history:gold:2Y": "fulfilled",
-    "history:silver:1D": "reused-previous: 国际银价 XAUS intraday history has insufficient points.",
-    "history:silver:5D": "reused-previous: 国际银价 XAUS intraday history has insufficient points.",
-    "history:silver:1M": "reused-previous: 国际银价 XAUS intraday history has insufficient points.",
-    "history:silver:6M": "reused-previous: 国际银价 XAUS intraday history has insufficient points.",
-    "history:silver:1Y": "reused-previous: 国际银价 XAUS intraday history has insufficient points.",
-    "history:silver:2Y": "reused-previous: 国际银价 XAUS intraday history has insufficient points.",
+    "history:gold:1D": "reused-previous: 503 Service Unavailable",
+    "history:gold:5D": "reused-previous: 503 Service Unavailable",
+    "history:gold:1M": "reused-previous: 503 Service Unavailable",
+    "history:gold:6M": "reused-previous: 503 Service Unavailable",
+    "history:gold:1Y": "reused-previous: 503 Service Unavailable",
+    "history:gold:2Y": "reused-previous: 503 Service Unavailable",
+    "history:silver:1D": "reused-previous: 503 Service Unavailable",
+    "history:silver:5D": "reused-previous: 503 Service Unavailable",
+    "history:silver:1M": "reused-previous: 503 Service Unavailable",
+    "history:silver:6M": "reused-previous: 503 Service Unavailable",
+    "history:silver:1Y": "reused-previous: 503 Service Unavailable",
+    "history:silver:2Y": "reused-previous: 503 Service Unavailable",
     "history:wti:1D": "fulfilled",
     "history:wti:5D": "fulfilled",
     "history:wti:1M": "fulfilled",
@@ -315,8 +315,8 @@
     "history:copper:1Y": "fulfilled",
     "history:copper:2Y": "fulfilled",
     "overview": "fulfilled",
-    "sectors": "fulfilled",
-    "breadth": "fulfilled"
+    "sectors": "rejected",
+    "breadth": "rejected"
   },
-  "refreshedAt": "2026-12-23T07:09:36.998Z"
+  "refreshedAt": "2026-12-24T07:20:44.204Z"
 }
