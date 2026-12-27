@@ -256,14 +256,14 @@
   ],
   "aShareBreadth": {
     "rising": 713,
-    "falling": 3579,
+    "falling": 2879,
     "flat": 56,
-    "total": 4348
+    "total": 3648
   },
   "aShareStatus": {
     "configured": false,
     "isTradingDay": null,
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "limited": false
   },
   "overview": {
@@ -318,5 +318,5 @@
     "sectors": "fulfilled",
     "breadth": "fulfilled"
   },
-  "refreshedAt": "2026-12-26T07:11:59.304Z"
+  "refreshedAt": "2026-12-27T07:05:26.307Z"
 }
