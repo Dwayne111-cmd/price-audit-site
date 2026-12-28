@@ -9,8 +9,8 @@
       "unit": "美元/盎司",
       "color": "#d97706",
       "favorite": true,
-      "price": 3636.99,
-      "change": 0.97,
+      "price": 3595.98,
+      "change": -1.06,
       "source": "Gold-API公开现货报价",
       "delayed": true,
       "unavailable": false
@@ -24,8 +24,8 @@
       "unit": "美元/盎司",
       "color": "#b7c4cf",
       "favorite": true,
-      "price": 42.622,
-      "change": 2.45,
+      "price": 41.626,
+      "change": -2.14,
       "source": "Gold-API公开现货报价",
       "delayed": true,
       "unavailable": false
@@ -62,223 +62,223 @@
   ],
   "sectors": [
     {
-      "name": "稀土",
-      "group": "other",
-      "change": 5.12,
-      "heat": 99,
-      "flow": 11.6,
-      "breadth": "4/4"
-    },
-    {
-      "name": "纺织鞋类制造",
-      "group": "other",
-      "change": 3.45,
-      "heat": 78,
-      "flow": 0.1,
-      "breadth": "1/1"
-    },
-    {
-      "name": "保险Ⅲ",
-      "group": "finance",
-      "change": 1.93,
-      "heat": 66,
-      "flow": -1,
-      "breadth": "5/5"
-    },
-    {
-      "name": "保险Ⅱ",
-      "group": "finance",
-      "change": 1.93,
-      "heat": 66,
-      "flow": -1,
-      "breadth": "5/5"
-    },
-    {
-      "name": "横向通用软件",
+      "name": "通信线缆及配套",
       "group": "tech",
-      "change": 1.69,
-      "heat": 78,
-      "flow": 14.9,
-      "breadth": "26/41"
+      "change": 5.13,
+      "heat": 99,
+      "flow": 17.7,
+      "breadth": "12/14"
     },
     {
-      "name": "港口",
+      "name": "种子",
       "group": "other",
-      "change": 1.55,
-      "heat": 62,
-      "flow": 0,
-      "breadth": "14/16"
+      "change": 3.08,
+      "heat": 76,
+      "flow": 1.6,
+      "breadth": "10/10"
+    },
+    {
+      "name": "玻纤制造",
+      "group": "other",
+      "change": 3.04,
+      "heat": 78,
+      "flow": 3.7,
+      "breadth": "8/8"
+    },
+    {
+      "name": "纺织服装设备",
+      "group": "other",
+      "change": 2.58,
+      "heat": 72,
+      "flow": 1,
+      "breadth": "8/14"
+    },
+    {
+      "name": "机床工具",
+      "group": "other",
+      "change": 2.56,
+      "heat": 76,
+      "flow": 5.6,
+      "breadth": "17/21"
+    },
+    {
+      "name": "公路货运",
+      "group": "other",
+      "change": 2.42,
+      "heat": 70,
+      "flow": 0.2,
+      "breadth": "4/4"
     },
     {
       "name": "粮食种植",
       "group": "other",
-      "change": 1.45,
-      "heat": 62,
+      "change": 2.37,
+      "heat": 69,
       "flow": -0.1,
       "breadth": "2/2"
     },
     {
-      "name": "国有大型银行Ⅲ",
-      "group": "finance",
-      "change": 1.39,
+      "name": "航天航空",
+      "group": "defense",
+      "change": 1.5,
+      "heat": 66,
+      "flow": 4.3,
+      "breadth": "45/65"
+    },
+    {
+      "name": "航空装备Ⅲ",
+      "group": "defense",
+      "change": 1.4,
       "heat": 62,
-      "flow": -1.4,
-      "breadth": "6/6"
+      "flow": 1,
+      "breadth": "36/50"
     },
     {
-      "name": "股份制银行Ⅲ",
-      "group": "finance",
-      "change": 0.61,
-      "heat": 58,
-      "flow": -3.4,
-      "breadth": "8/8"
-    },
-    {
-      "name": "银行",
-      "group": "finance",
-      "change": 0.48,
-      "heat": 61,
-      "flow": -7.3,
-      "breadth": "32/37"
-    },
-    {
-      "name": "银行Ⅱ",
-      "group": "finance",
-      "change": 0.48,
-      "heat": 61,
-      "flow": -7.3,
-      "breadth": "32/37"
-    },
-    {
-      "name": "证券Ⅲ",
-      "group": "finance",
-      "change": 0.24,
-      "heat": 56,
-      "flow": 3.8,
-      "breadth": "30/40"
-    },
-    {
-      "name": "证券Ⅱ",
-      "group": "finance",
-      "change": 0.24,
-      "heat": 56,
-      "flow": 3.8,
-      "breadth": "30/40"
-    },
-    {
-      "name": "航空运输",
+      "name": "航空装备Ⅱ",
       "group": "defense",
-      "change": -0.41,
-      "heat": 47,
-      "flow": -0.4,
-      "breadth": "1/7"
+      "change": 1.4,
+      "heat": 62,
+      "flow": 1,
+      "breadth": "36/50"
     },
     {
-      "name": "航空机场",
-      "group": "defense",
-      "change": -0.45,
-      "heat": 47,
-      "flow": -0.7,
-      "breadth": "2/11"
-    },
-    {
-      "name": "磷肥及磷化工",
+      "name": "油气及炼化工程",
       "group": "cycle",
-      "change": -0.51,
-      "heat": 46,
-      "flow": -0.1,
-      "breadth": "3/10"
-    },
-    {
-      "name": "炼油化工",
-      "group": "cycle",
-      "change": -0.62,
-      "heat": 46,
-      "flow": -0.5,
-      "breadth": "4/9"
-    },
-    {
-      "name": "保险重仓",
-      "group": "finance",
-      "change": -1.12,
-      "heat": 51,
-      "flow": -10,
-      "breadth": "32/66"
-    },
-    {
-      "name": "煤炭开采",
-      "group": "cycle",
-      "change": -1.23,
-      "heat": 45,
-      "flow": -5.2,
-      "breadth": "6/28"
-    },
-    {
-      "name": "磷化工",
-      "group": "cycle",
-      "change": -1.28,
-      "heat": 43,
-      "flow": -3.6,
-      "breadth": "11/44"
-    },
-    {
-      "name": "参股保险",
-      "group": "finance",
-      "change": -1.39,
-      "heat": 44,
-      "flow": 4.8,
-      "breadth": "25/70"
-    },
-    {
-      "name": "综合电力设备商",
-      "group": "cycle",
-      "change": -1.48,
-      "heat": 38,
+      "change": 1.24,
+      "heat": 60,
       "flow": -0.3,
-      "breadth": "0/2"
+      "breadth": "4/5"
+    },
+    {
+      "name": "保险新进",
+      "group": "finance",
+      "change": 0.92,
+      "heat": 73,
+      "flow": 15.5,
+      "breadth": "70/113"
+    },
+    {
+      "name": "电力",
+      "group": "cycle",
+      "change": 0.78,
+      "heat": 56,
+      "flow": -0.2,
+      "breadth": "83/104"
+    },
+    {
+      "name": "第四代半导体",
+      "group": "tech",
+      "change": 0.77,
+      "heat": 57,
+      "flow": -0.7,
+      "breadth": "3/5"
+    },
+    {
+      "name": "半导体设备",
+      "group": "tech",
+      "change": 0.66,
+      "heat": 56,
+      "flow": -0.5,
+      "breadth": "17/28"
+    },
+    {
+      "name": "绿色电力",
+      "group": "cycle",
+      "change": 0.57,
+      "heat": 55,
+      "flow": -0.1,
+      "breadth": "116/164"
     },
     {
       "name": "煤化工",
       "group": "cycle",
-      "change": -1.54,
-      "heat": 39,
-      "flow": -1.4,
-      "breadth": "0/10"
+      "change": 0.45,
+      "heat": 54,
+      "flow": 0.1,
+      "breadth": "7/10"
+    },
+    {
+      "name": "炼油化工",
+      "group": "cycle",
+      "change": 0.4,
+      "heat": 54,
+      "flow": 1,
+      "breadth": "8/9"
     },
     {
       "name": "煤化工概念",
       "group": "cycle",
-      "change": -1.78,
-      "heat": 46,
-      "flow": -10.7,
-      "breadth": "11/69"
+      "change": 0.37,
+      "heat": 53,
+      "flow": -0.1,
+      "breadth": "41/66"
+    },
+    {
+      "name": "股份制银行Ⅲ",
+      "group": "finance",
+      "change": 0.36,
+      "heat": 56,
+      "flow": -3.1,
+      "breadth": "7/8"
+    },
+    {
+      "name": "电力设备",
+      "group": "cycle",
+      "change": 0.34,
+      "heat": 67,
+      "flow": 14.1,
+      "breadth": "217/392"
+    },
+    {
+      "name": "参股保险",
+      "group": "finance",
+      "change": 0.3,
+      "heat": 55,
+      "flow": -2.9,
+      "breadth": "34/70"
+    },
+    {
+      "name": "氟化工概念",
+      "group": "cycle",
+      "change": 0.21,
+      "heat": 52,
+      "flow": 0.4,
+      "breadth": "23/43"
+    },
+    {
+      "name": "磷化工",
+      "group": "cycle",
+      "change": 0.09,
+      "heat": 54,
+      "flow": -2.9,
+      "breadth": "26/41"
     }
   ],
   "aShareBreadth": {
-    "rising": 713,
-    "falling": 2879,
-    "flat": 56,
-    "total": 3648
+    "rising": 1107,
+    "falling": 970,
+    "flat": 93,
+    "total": 2170
   },
   "aShareStatus": {
     "configured": false,
     "isTradingDay": null,
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "limited": false
   },
   "overview": {
     "shanghai": {
       "code": "s_sh000001",
       "name": "��ָ֤��",
-      "price": 3557.74,
-      "change": -0.72,
+      "price": 3553.67,
+      "change": -0.11,
       "source": "腾讯财经公开行情"
     },
     "shenzhen": {
       "code": "s_sz399001",
       "name": "��֤��ָ",
-      "price": 10310.05,
-      "change": -1.6,
+      "price": 10274.88,
+      "change": -0.34,
       "source": "腾讯财经公开行情"
     },
     "usdcny": null
@@ -318,5 +318,5 @@
     "sectors": "fulfilled",
     "breadth": "fulfilled"
   },
-  "refreshedAt": "2026-12-27T07:05:26.307Z"
+  "refreshedAt": "2026-12-28T07:58:54.030Z"
 }
