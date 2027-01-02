@@ -255,15 +255,15 @@
     }
   ],
   "aShareBreadth": {
-    "rising": 2900,
-    "falling": 0,
-    "flat": 25,
-    "total": 2925
+    "rising": 4233,
+    "falling": 312,
+    "flat": 104,
+    "total": 4649
   },
   "aShareStatus": {
     "configured": false,
     "isTradingDay": null,
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "limited": false
   },
   "overview": {
@@ -315,8 +315,8 @@
     "history:copper:1Y": "fulfilled",
     "history:copper:2Y": "fulfilled",
     "overview": "fulfilled",
-    "sectors": "rejected",
-    "breadth": "rejected"
+    "sectors": "fulfilled",
+    "breadth": "fulfilled"
   },
-  "refreshedAt": "2027-01-01T08:07:07.464Z"
+  "refreshedAt": "2027-01-02T07:40:40.309Z"
 }
